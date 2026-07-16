@@ -1,6 +1,8 @@
-# indian-tax-calc — a Claude Code skill for Indian income tax & ITR filing
+# tax-sarathi 🏇
 
-A [Claude Code skill](https://docs.claude.com/en/docs/claude-code/skills) that teaches Claude to:
+**Sarathi** (सारथी) — *charioteer*. Like Krishna guiding Arjuna: **you** drive your ITR filing on the portal; this skill rides along, guides, and verifies every screen before you commit. It never touches the reins — Submit, Pay, and e-verify stay with you.
+
+A [Claude Code skill](https://docs.claude.com/en/docs/claude-code/skills) for Indian income tax & ITR filing (the installed skill is named `indian-tax-calc`) that teaches Claude to:
 
 - **Calculate Indian taxes for FY 2025-26** — income tax under old & new regimes, STCG/LTCG on equity, F&O business income, advance tax, with 87A rebate and marginal-relief awareness.
 - **Watch your ITR filing live** — the standout feature. While *you* fill your return on [eportal.incometax.gov.in](https://eportal.incometax.gov.in), Claude attaches read-only to your Chrome tab (Playwright over CDP) and verifies every screen against the computed return: prefilled figures vs AIS/TIS, tax computation, challan credit, validation errors. You keep full control — Claude never clicks Submit, Pay, or e-verify.
