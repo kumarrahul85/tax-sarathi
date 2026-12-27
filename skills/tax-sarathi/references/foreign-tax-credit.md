@@ -63,6 +63,28 @@ From the Department's [step-by-step guide](https://www.incometax.gov.in/iec/fopo
 - **FSI**, for each country and income head: country code (ISD code), taxpayer identification number there (passport number if none), income, tax paid abroad, Indian tax on that income, relief, section 90, 90A or 91, and the treaty article.
 - **TR**, a summary by country: tax paid equals the FSI total of tax paid; relief equals the FSI total of relief.
 
+## Revised return and Form 67 on the portal
+
+Seen while drafting an AY 2026-27 ITR-2 and Form 67 in December 2026.
+
+**Form 67** (e-File, Income Tax Forms, tab "Forms as per Income Tax Act 1961"; use the search box). Four parts: Part A, Part B, Attachments, Verification. Part A wants, per country, the income, the tax paid abroad, the Indian tax on that income, the treaty article and rate, and the credit claimed.
+
+- Indian tax on the income = income x (total tax including surcharge and cess / total income).
+- Cap the credit at the treaty rate and use the same rupee figure in Form 67, FSI and TR.
+- Prepare one merged PDF of proof (working, 1042-S, statements). The 1042-S covers a calendar year, so add broker statements for January to March.
+
+**Revised ITR-2** (section 139(5)). The draft does not copy the original return. Re-enter from the original and compare each schedule total:
+
+- Regime falls back to **new**. If the original used the old regime, set "opting out" to Yes before anything else.
+- "Do you hold foreign assets?" at the foot of Part B-TTI falls back to **No**. Set it to Yes.
+- HRA exemption, 80C and 80D come up empty. 80C has its own schedule: add it from "Add More Schedules". The VI-A box is locked until then. Use "Skip Questions" after adding, so the wizard does not change filled data.
+- The whole dividend lands in the first quarter column. Split it by payment date.
+- Delete the empty "profit in lieu of salary" row, and unselect "Tax deferred on ESOP" unless the employer is an eligible start-up (section 80-IAC). Both block submission.
+- FSI needs the foreign taxpayer number (or passport number), and table A2 needs the account number. The row does not save without them, and the user must type them: leave these two pages for last.
+- Editing a schedule can un-confirm later ones. Reconfirm FSI, TR, FA and Part B-TTI at the end.
+
+**If the original refund was already paid**, a revised return with a smaller refund means the difference goes back. The user can pay it as self-assessment tax before submitting, or wait for a demand. Show the amount; the user decides and pays.
+
 ## Check before submitting
 
 - Foreign income in OS or CG equals foreign income in FSI.

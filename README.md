@@ -9,9 +9,10 @@ A [Claude Code skill](https://docs.claude.com/en/docs/claude-code/skills) for In
 | ITR-1/2/3/4 workflow, regime choice, deductions, tax calculation | file-itr |
 | Schedule FA, including CSV upload quirks | tax-sarathi |
 | Schedule FSI and TR, Form 67 / Form 44 foreign tax credit | tax-sarathi |
+| Answering a 143(1) demand: part payment, rectification, response | tax-sarathi |
 | Claude checking each portal screen as you fill it | tax-sarathi |
 
-The live check and part of the CSV notes come from real AY 2026-27 filings. The foreign-asset and tax-credit guides were compiled afterwards from official and published sources and **have not yet been through a filing**.
+The live check and part of the CSV notes come from real AY 2026-27 filings. The foreign-asset and tax-credit guides were compiled from official and published sources, then used in December 2026 for one revised ITR-2 with Form 67 and one FAST-DS Form 1. The demand guide comes from one case. All of these were accepted by the portal, but **the Department has not yet processed them**.
 
 ## Install
 
@@ -41,6 +42,7 @@ Ask Claude things like:
 
 - *"I have US shares through an Indian app. What goes in Schedule FA?"*
 - *"US tax was cut from my dividends. How do I claim it back?"*
+- *"I got a 143(1) demand. Is it right, and how do I answer it?"*
 - *"I'm filing ITR-2 now. Start a debug Chrome and check my screens."* Then say **"check"** at each screen.
 
 ## Security notes
@@ -52,7 +54,7 @@ Ask Claude things like:
 
 ## Disclaimer
 
-A personal tool for self-review, not professional tax advice. Rules are as checked on 29 November 2026, mainly for AY 2026-27. Income from 1 April 2026 falls under the Income-tax Act, 2025: check current rules before relying on anything here. For anything non-trivial, consult a Chartered Accountant.
+A personal tool for self-review, not professional tax advice. Rules are as checked on 29 November 2026 (portal notes: December 2026), mainly for AY 2026-27. Income from 1 April 2026 falls under the Income-tax Act, 2025: check current rules before relying on anything here. For anything non-trivial, consult a Chartered Accountant.
 
 ## Credits
 

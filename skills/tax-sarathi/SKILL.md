@@ -1,13 +1,13 @@
 ---
 name: tax-sarathi
-description: Use when an Indian resident's income-tax matter involves foreign shares or accounts (US stocks, RSUs, ESPP, INDmoney, Vested, 1042-S, Schedule FA, Schedule FSI or TR, Form 67, Form 44, foreign tax credit, DTAA), when screens on the ITR e-filing portal need checking while the user fills a return, or when a Schedule FA CSV upload or portal validation fails.
-version: 2.0.0
+description: Use when an Indian resident's income-tax matter involves foreign shares or accounts (US stocks, RSUs, ESPP, INDmoney, Vested, 1042-S, Schedule FA, Schedule FSI or TR, Form 67, Form 44, foreign tax credit, DTAA), when screens on the ITR e-filing portal need checking while the user fills a return, when a Schedule FA CSV upload or portal validation fails, or when answering a tax demand (143(1) intimation, outstanding demand, rectification, 234B interest dispute).
+version: 2.1.0
 license: MIT
 ---
 
 # Tax Sarathi
 
-An add-on to the `itr-india` skill ([shivprime94/file-itr](https://github.com/shivprime94/file-itr)). `itr-india` runs the return. This skill adds foreign assets, foreign tax credit and live checking of the portal.
+An add-on to the `itr-india` skill ([shivprime94/file-itr](https://github.com/shivprime94/file-itr)). `itr-india` runs the return. This skill adds foreign assets, foreign tax credit, answering demands and live checking of the portal.
 
 `itr-india` groups Form 67 and Schedule FSI/TR with non-resident returns and calls them out of scope. **Residents with foreign shares need them.** For those parts, use this skill; do not turn the user away.
 
@@ -17,13 +17,14 @@ An add-on to the `itr-india` skill ([shivprime94/file-itr](https://github.com/sh
 |---|---|
 | Holds, or held, anything outside India | `references/foreign-assets.md` |
 | Foreign dividend, interest or gain, with or without foreign tax | `references/foreign-tax-credit.md` |
+| Got a 143(1) demand, or has an outstanding demand | `references/demand-response.md` |
 | Filling the portal and wants screens checked | Live portal check, below |
 | Any tax figure is needed | Tax figures, below |
 
 ## Always
 
 - Establish residential status first. Schedule FA is for residents who are ordinarily resident.
-- Name the year a rule applies to. Facts here are for AY 2026-27 (income of April 2025 to March 2026) unless marked, and were checked on 29 November 2026. For another year, re-check an official source before using a figure or date.
+- Name the year a rule applies to. Facts here are for AY 2026-27 (income of April 2025 to March 2026) unless marked, and were checked on 29 November 2026; portal notes were added in December 2026. For another year, re-check an official source before using a figure or date.
 - Never click Submit, Pay or e-Verify, and never handle passwords or OTPs.
 
 ## Tax figures

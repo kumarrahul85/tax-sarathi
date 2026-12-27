@@ -41,6 +41,7 @@ Use the State Bank of India telegraphic transfer (TT) buying rate on the relevan
 
 - Broker statements from account opening, not just this year: acquisition dates and cost come from there.
 - Each RSU vest and ESPP purchase is a separate lot.
+- Peak value: check price x exchange rate x quantity for **every day** of the calendar year. Do not assume the closing value is the peak.
 - If a date or cost cannot be found, tell the user. Do not fill in a guess without saying so.
 
 ## If something was left out earlier
@@ -56,6 +57,14 @@ From the Department's [Form 1 FAQ](https://www.incometax.gov.in/iec/foportal/new
 |---|---|---|
 | Asset bought from already-taxed income, or while non-resident, but left out of the schedule | Rs 5 crore | flat Rs 1 lakh |
 | Untaxed foreign income or unexplained asset | Rs 1 crore (assets plus income) | 60% of value or income |
+
+Filling Form 1 (done once, December 2026):
+
+- Check the category from the returns actually filed: was the asset missing from the schedule, and was the income behind it taxed?
+- One row per asset, using the earliest year it was missed.
+- Attachments: one file per section, and ZIP files are rejected. Merge everything into a single PDF.
+- Payment comes only after the Department issues Form 2. Then Form 3 with proof of payment, then the Department's Form 4. An unpaid declaration gives no protection.
+- Income missing from the **current** year's return is a separate job: revised return plus Form 67.
 
 The window opened on 16 August 2026 and takes Form 1 on the e-filing portal. Weigh it against the Rs 20 lakh penalty exemption above, and tell the user to take a chartered accountant's advice before paying: the payment is a legal step Claude should not decide for them.
 
