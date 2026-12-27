@@ -58,7 +58,7 @@ From the Department's [Form 1 FAQ](https://www.incometax.gov.in/iec/foportal/new
 | Asset bought from already-taxed income, or while non-resident, but left out of the schedule | Rs 5 crore | flat Rs 1 lakh |
 | Untaxed foreign income or unexplained asset | Rs 1 crore (assets plus income) | 60% of value or income |
 
-Filling Form 1 (done once, December 2026):
+Filling Form 1 (notes as of December 2026):
 
 - Check the category from the returns actually filed: was the asset missing from the schedule, and was the income behind it taxed?
 - One row per asset, using the earliest year it was missed.

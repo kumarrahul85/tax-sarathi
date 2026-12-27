@@ -12,7 +12,7 @@ A [Claude Code skill](https://docs.claude.com/en/docs/claude-code/skills) for In
 | Answering a 143(1) demand: part payment, rectification, response | tax-sarathi |
 | Claude checking each portal screen as you fill it | tax-sarathi |
 
-The live check and part of the CSV notes come from real AY 2026-27 filings. The foreign-asset and tax-credit guides were compiled from official and published sources, then used in December 2026 for one revised ITR-2 with Form 67 and one FAST-DS Form 1. The demand guide comes from one case. All of these were accepted by the portal, but **the Department has not yet processed them**.
+The live check and part of the CSV notes come from real AY 2026-27 filings. The foreign-asset and tax-credit guides were compiled from official and published sources, then used in December 2026 for one revised ITR-2 with Form 67. The FAST-DS notes are a summary to check against the Department's FAQ. The demand guide comes from one case. All of these were accepted by the portal, but **the Department has not yet processed them**.
 
 ## Install
 
